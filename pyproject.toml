@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "testtask"
+version = "0.1.0"
+description = ""
+authors = ["blwolhppt"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+django = "4.1"
+djangorestframework = "3.14.0"
+requests = "2.31"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
