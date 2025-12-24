@@ -1,3 +1,8 @@
+### Используемые библиотеки и фреймворки: 
+- Django REST Framework
+- request
+- poetry
+
 ### Запуск
 1. Установить poetry:
 ```angular2html
